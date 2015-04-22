@@ -40,10 +40,10 @@ Navega al sitio de github e ingresa con tu usuario y password. Luego tendrás qu
 
 En nuestra estación de trabajo ejecutamos las siguientes instrucciones (debes ajustarlas según tu nombre de usuario, remplazando [tu_cuenta_de_github] por tu nombre):
 
-cd ~
-mkdir bachaco-ve
-cd bachaco-ve
-git clone git@github.com:[tu_cuenta_de_github]/l10n_ve.git
+    cd ~
+    mkdir bachaco-ve
+    cd bachaco-ve
+    git clone git@github.com:[tu_cuenta_de_github]/l10n_ve.git
 
 De esta manera nos quedará la copia local instalada en ~/bachaco-ve/l10n_ve.
 
@@ -59,10 +59,10 @@ Una vez que hemos terminado de modificar algún archivo, vamos a querer enviarlo
 
 Mediante el comando git status podemos ver los archivos que hemos modificado localmente. Con el comando git add, le indicamos a git cuáles son los archivos que vamos a querer confirmar (commit). Con git commit confirmamos los cambios en nuestro repositorio local y finalmente, con git push origin master subimos los cambios locales a nuestro repositorio origin. Situados en el directorio del repositorio, en nuestro caso  ~/bachaco-ve/l10n_ve, estos serían los comandos que deberemos ejecutar:
 
-`git status
-git add .
-git commit -m "Agregue información del Modulo l10n_ve"
-git push origin master`
+    git status
+    git add .
+    git commit -m "Agregue información del Modulo l10n_ve"
+    git push origin master`
 
 En caso de haber cargado una incidencia para ese archivo, es súmamente útil incluir el texto fixes seguido del signo # y el número de la incidencia en el texto que utilizamos al hacer el commit, de la siguiente manera git commit -m "fixes #34 - Agregue información del Modulo l10n_ve". De esta manera github relacionará nuestros cambios con el incidente y lo cerrará automáticamente.
 
@@ -75,8 +75,8 @@ A medida que sigamos trabajando, debemos mantener actualizados nuestros reposito
 git remote add bachaco-ve git@github.com:Bachaco-ve/l10n_ve.git
 Cuando necesitemos traer las actualizaciones de main, deberemos ejecutar:
 
-git fetch bachaco-ve
-git merge bachacho-ve/master
+    git fetch bachaco-ve
+    git merge bachacho-ve/master
 
   
 Realizado por: [jelitox](https://github.com/jelitox)
